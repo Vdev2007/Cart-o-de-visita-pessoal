@@ -1,0 +1,106 @@
+@charset "UTF-8";
+* {
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(90deg, rgb(107, 107, 182), rgb(250, 249, 230));
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.cartao {
+  background-color: rgb(111, 111, 124);
+  width: 455px;
+  height: 600px;
+  margin: 0 auto;
+  margin-top: 100px;
+  border: 2px solid rgb(30, 70, 201);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 60px 60px 60px rgba(0, 0, 0, 0.6);
+}
+.cartao img {
+  width: 150px;
+  margin: 25px;
+  border-radius: 10px;
+  border: 2px solid wheat;
+  border-left: none;
+  border-top: none;
+  transition: 0.5s;
+  cursor: pointer;
+}
+.cartao img:hover {
+  transform: scale(1.08);
+}
+.cartao #botao {
+  border: none;
+  padding: 15px;
+  overflow: hidden;
+  width: 100%;
+  border-radius: 1px;
+  background-color: rgb(30, 70, 201);
+  cursor: pointer;
+  transition: 1s;
+  margin-top: 61%;
+}
+.cartao #botao:hover {
+  background: rgb(10, 0, 100);
+  color: white;
+}
+.cartao #popup {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  background: #22c55e;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  opacity: 0;
+  transition: 0.4s;
+  font-weight: bold;
+}
+.cartao #popup.mostrar {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+.cartao span {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.cartao .descriçao {
+  font-size: 14px;
+  margin-left: 43%;
+  margin-top: -67%;
+}
+.cartao .social-links i {
+  color: rgb(245, 222, 179);
+  font-size: 35px;
+  margin-left: 3%;
+  letter-spacing: 8px;
+}
+
+h2 {
+  color: wheat;
+  text-align: center;
+  font-size: 25px;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+
+.ocupação {
+  color: rgb(30, 70, 201);
+  font-size: 19px;
+  margin-top: -12px;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
+}
+
+.rodape {
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgb(245, 222, 179);
+  margin-top: auto;
+}/*# sourceMappingURL=index.css.map */
